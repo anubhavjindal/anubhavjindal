@@ -1,8 +1,15 @@
 # Hi, I'm Anubhav Jindal
 
-Senior Software Engineer at **Cloudera** (Santa Clara), working on **Apache Impala** and Cloudera Data Warehouse — distributed SQL, query execution, and zero-downtime upgrades on Kubernetes.
+**Senior Software Engineer at Cloudera** in Santa Clara, California — Apache Impala & Cloudera Data Warehouse: Kubernetes, OAuth/JWT, distributed SQL.
 
-MS in Computer Science, University of Southern California.
+MS in Computer Science, University of Southern California. Previously an Amazon intern (AWS EBS).
+
+## At Cloudera
+
+- **Designed and built Impala on Kubernetes end to end** — the open-source Kubernetes operator, Helm chart, and ImpalaCluster CRD ([apache/impala](https://github.com/apache/impala)). Recognized with a Cloudera **Code Award** (Apr 2026) for the Impala on Taikun POC.
+- **Multi-IdP OAuth/JWT authentication** for Impala ([IMPALA-14799](https://issues.apache.org/jira/browse/IMPALA-14799)).
+- **Own and maintain the CDW (DWX) server** and its APIs, with broad CDP CLI coverage across CDW features.
+- Zero-downtime upgrades, Statestore high availability, diagnostic bundles, virtual-warehouse startup and sizing, observability — and broad production on-call across customer escalations.
 
 ## What I build
 
@@ -24,4 +31,5 @@ Public repos here are mostly my USC-era projects (information retrieval, databas
 ## Elsewhere
 
 - Website: [anubhavjindal.com](https://anubhavjindal.com)
+- LinkedIn: [linkedin.com/in/anubhav-jindal](https://www.linkedin.com/in/anubhav-jindal)
 - Interests: distributed systems, photography and astrophotography, space, table tennis
